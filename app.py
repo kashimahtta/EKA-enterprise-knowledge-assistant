@@ -2,7 +2,7 @@ import os
 import streamlit as st
 from langchain_community.vectorstores import FAISS
 from langchain_openai import OpenAIEmbeddings, ChatOpenAI
-from langchain.prompts import ChatPromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
 
 from config import OPENAI_API_KEY, has_openai_api_key
 from vectorstore.rebuild_vectorstore import rebuild_vectorstore
